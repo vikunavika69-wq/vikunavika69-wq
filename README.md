@@ -1,16 +1,57 @@
-## Hi there 👋
+# Hi, I'm Viktoria 👋  
 
-<!--
-**vikunavika69-wq/vikunavika69-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student  
+💻 Future Backend Developer  
+🗄️ Focused on SQL & Database Systems  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+I am a Computer Science student passionate about backend development and structured data systems.  
+I enjoy working with SQL, relational databases, and building logical system structures.
+
+Currently improving:
+- SQL query optimization
+- Database schema design
+- Backend logic development
+- AI-assisted workflows
+
+---
+
+## 🛠️ Tech Stack
+
+**Programming Languages:**
+- C++
+- Python
+
+**Web Basics:**
+- HTML / CSS
+
+**Databases:**
+- SQL
+- MySQL
+
+**Tools:**
+- Git & GitHub
+- Excel
+- Figma
+
+
+---
+
+## 📂 Current Focus
+
+🔹 Building a SQL-based Student Management System  
+🔹 Learning advanced query optimization  
+🔹 Practicing structured backend logic  
+
+---
+
+## 📫 Contact
+
+LinkedIn: www.linkedin.com/in/viktoria-gigauri
+
+---
+
+⭐ Always learning. Always improving.
